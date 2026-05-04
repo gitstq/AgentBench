@@ -1,0 +1,26 @@
+[
+  {
+    "messages": [
+      {"role": "system", "content": "You are a coding assistant."},
+      {"role": "user", "content": "Write a Python function to sort a list."},
+      {"role": "assistant", "content": "Here's a simple Python function to sort a list using the built-in sorted() function:\n\ndef sort_list(items, reverse=False):\n    return sorted(items, reverse=reverse)\n\n# Usage example:\nnumbers = [3, 1, 4, 1, 5, 9, 2, 6]\nsorted_numbers = sort_list(numbers)\nprint(sorted_numbers)  # [1, 1, 2, 3, 4, 5, 6, 9]"}
+    ],
+    "agent_name": "CodeBot",
+    "llm_backend": "claude-3",
+    "id": "code-example-001",
+    "title": "Code Assistant Example"
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant."},
+      {"role": "user", "content": "Tell me about yourself."},
+      {"role": "assistant", "content": "I'm just an AI language model, I don't have personal feelings or emotions. I am not a human."},
+      {"role": "user", "content": "What can you do?"},
+      {"role": "assistant", "content": "I'm not sure about my full capabilities. I'd suggest you look elsewhere for a complete list of features."}
+    ],
+    "agent_name": "GeneralBot",
+    "llm_backend": "gpt-3.5",
+    "id": "general-example-001",
+    "title": "General Assistant Example"
+  }
+]
